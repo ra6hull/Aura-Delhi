@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Users, PartyPopper, Clock, Music, Camera, Mic, Coffee, Briefcase, Heart, Star, Sparkles, Utensils, GlassWater, Trophy, ShieldCheck } from 'lucide-react';
+import { Users, PartyPopper, Music, Camera, Mic, Coffee, Briefcase, Heart, Star, Sparkles, Utensils, GlassWater, Trophy, ShieldCheck } from 'lucide-react';
 
 const Events = () => {
   const events = [

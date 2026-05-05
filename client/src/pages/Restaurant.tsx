@@ -92,7 +92,7 @@ const Restaurant = () => {
       </motion.div>
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
-        {categories.map((category, catIdx) => (
+        {categories.map((category, _) => (
           <motion.div key={category.name} initial={{ opacity: 0, scale: 0.95 }} whileInView={{ opacity: 1, scale: 1 }} className="glassmorphism p-8 rounded-3xl">
             <h2 className="text-3xl font-bold mb-8 text-blue-400 border-b border-white/10 pb-4">{category.name}</h2>
             <div className="space-y-6 max-h-[600px] overflow-y-auto pr-4 custom-scrollbar">

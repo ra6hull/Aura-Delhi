@@ -1,6 +1,5 @@
 import { useState } from 'react';
-import { motion } from 'framer-motion';
-import { Star, Send, MessageSquare } from 'lucide-react';
+import { Star, Send } from 'lucide-react';
 
 const FeedbackSection = () => {
   const [rating, setRating] = useState(0);
