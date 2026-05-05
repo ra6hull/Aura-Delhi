@@ -193,7 +193,7 @@ This starts both frontend and backend concurrently:
 
 ## 👤 Author
 
-**Abhinav** — [@ra6hull](https://github.com/ra6hull)
+**Rahul ** — [@ra6hull](https://github.com/ra6hull)
 
 ---
 
